@@ -1,24 +1,24 @@
-# 知识图谱问答系统前端
+# 格物SciAgent 前端系统 —— 面向科学文献的智能问答与图谱可视化交互平台
 
-这个项目是一个基于知识图谱的智能问答系统的前端界面，使用Streamlit构建，提供了友好的用户交互体验。前端与服务端紧密配合，支持多种Agent类型的问答模式、知识图谱可视化、实时流式响应等功能。
+本项目为“格物SciAgent”的智能交互前端界面，基于 **Streamlit** 构建，旨在为科研人员提供高效、直观的文献知识探索体验。前端与后端无缝对接，集成了多种科研问答模式（多 Agent 路由）、实时流式推理展示以及 Neo4j 风格的交互式知识图谱可视化功能。
 
 ## 项目结构
 
 ```
 frontend/
 ├── app.py                          # 应用入口文件，初始化Streamlit应用
-├── components/                     # UI组件模块
+├── components/                     # 科研UI组件模块
 │   ├── __init__.py
-│   ├── chat.py                     # 聊天界面组件
+│   ├── chat.py                     # 科研对话交互页面组件
 │   ├── debug.py                    # 调试面板组件
-│   ├── knowledge_graph/            # 知识图谱相关组件
+│   ├── knowledge_graph/            # 科研知识图谱相关组件
 │   │   ├── __init__.py
-│   │   ├── display.py              # 知识图谱展示组件
-│   │   ├── interaction.py          # 知识图谱交互脚本
-│   │   ├── kg_styles.py            # 知识图谱样式
-│   │   ├── management.py           # 知识图谱管理组件
-│   │   └── visualization.py        # 知识图谱可视化组件
-│   ├── sidebar.py                  # 侧边栏组件
+│   │   ├── display.py              # 科学知识图谱展示组件
+│   │   ├── interaction.py          # 科学知识图谱交互脚本
+│   │   ├── kg_styles.py            # 科学知识图谱样式
+│   │   ├── management.py           # 科学知识图谱管理组件
+│   │   └── visualization.py        # 科学知识图谱可视化组件
+│   ├── sidebar.py                  # 侧边栏（文献上传与管理）
 │   └── styles.py                   # 全局样式定义
 ├── frontend_config/                # 前端配置
 │   ├── __init__.py
