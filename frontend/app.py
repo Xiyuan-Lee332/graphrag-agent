@@ -11,7 +11,7 @@ def main():
     """主应用入口函数"""
     # 页面配置
     st.set_page_config(
-        page_title="GraphRAG Chat Interface",
+        page_title="格物SciAgent-科学文献智能问答",
         page_icon="🤖",
         layout="wide"
     )
